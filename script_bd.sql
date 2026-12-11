@@ -49,3 +49,5 @@ INSERT INTO paciente (nome, cpf) VALUES
 ('Elena Rocha', '555.555.555-55');
 
 INSERT INTO consulta (id_medico, id_paciente, data_consulta, horario) VALUES
+(1, 1, '2026-12-11', 9),
+(2, 2, '2026-12-11', 12);
