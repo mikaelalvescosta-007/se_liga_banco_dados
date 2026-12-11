@@ -34,3 +34,6 @@ CREATE TABLE consulta (
    CONSTRAINT uq_consulta_medico_horario UNIQUE (id_medico, data_consulta, horario),
    CONSTRAINT ck_consulta_horario CHECK (horario IN (9, 10, 12, 13, 15))
 );
+-- ==========================================
+-- 4 INSERTS INICIAIS
+-- ==========================================
