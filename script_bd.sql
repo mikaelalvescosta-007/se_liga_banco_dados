@@ -16,7 +16,7 @@ CREATE TABLE paciente(
   cpf VARCHAR(14) NOT NULL,
   data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   CONSTRAINT uq_paciente_cpf UNIQUE (cpf)
-)
+);
 -- ==========================================
 -- 3 TABELA: consulta
 -- ==========================================
