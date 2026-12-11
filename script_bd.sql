@@ -47,3 +47,5 @@ INSERT INTO paciente (nome, cpf) VALUES
 ('Carla Souza', '333.333.333-33'),
 ('Diego Lima', '444.444.444-44'),
 ('Elena Rocha', '555.555.555-55');
+
+INSERT INTO consulta (id_medico, id_paciente, data_consulta, horario) VALUES
