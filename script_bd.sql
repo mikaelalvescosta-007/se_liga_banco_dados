@@ -28,4 +28,9 @@ CREATE TABLE consulta (
   horario INT NOT NULL,
   status VARCHAR(20) DEFAULT 'AGENDADA',
   data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  
+   CONSTRAINT fk_consulta_medico FOREIGN KEY (id_medico) REFERENCES medico (id_medico),
+   CONSTRAINT fk_consulta_paciente FOREIGN KEY (id_paciente) REFERENCES paciente (id_paciente),
+   CONSTRAINT uq_consulta_medico_horario UNIQUE (id_medico, data_consulta, horario),
+   CONSTRAINT ck_consulta_horario CHECK (horario IN (9, 10, 12, 13, 15))
 );
