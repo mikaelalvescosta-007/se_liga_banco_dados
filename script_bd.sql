@@ -37,3 +37,6 @@ CREATE TABLE consulta (
 -- ==========================================
 -- 4 INSERTS INICIAIS
 -- ==========================================
+INSERT INTO medico (nome, especialidade) VALUES
+('Dr. Marcos', 'Ortopedista'),
+('Dr. Gustavo', 'Cardiologia');
