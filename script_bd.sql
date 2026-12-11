@@ -42,3 +42,8 @@ INSERT INTO medico (nome, especialidade) VALUES
 ('Dr. Gustavo', 'Cardiologia');
 
 INSERT INTO paciente (nome, cpf) VALUES
+('Ana Silva', '111.111.111-11'),
+('Bruno Costa', '222.222.222-22'),
+('Carla Souza', '333.333.333-33'),
+('Diego Lima', '444.444.444-44'),
+('Elena Rocha', '555.555.555-55');
