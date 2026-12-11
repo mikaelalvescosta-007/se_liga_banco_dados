@@ -3,7 +3,7 @@
 -- ==========================================
 CREATE TABLE medico (
   id_medico SERIAL PRIMARY KEY,
-  nome VARCHAR(250) not null,
+  nome VARCHAR(250) NOT NULL,
   especialidade VARCHAR(50) DEFAULT 'ORTOPEDISTA',
   data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 ):
@@ -12,8 +12,8 @@ CREATE TABLE medico (
 -- ==========================================
 CREATE TABLE paciente(
   id_paciente SERIAL PRIMARY KEY,
-  nome VARCHAR(250) not null,
-  cpf VARCHAR(14) not null,
+  nome VARCHAR(250) NOT NULL,
+  cpf VARCHAR(14) NOT NULL,
   data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
   CONSTRAINT uq_paciente_cpf UNIQUE (cpf)
 ):
