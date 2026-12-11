@@ -21,5 +21,11 @@ CREATE TABLE paciente(
 -- 3 TABELA: consulta
 -- ==========================================
 CREATE TABLE consulta (
-  
+  id_consulta SERIAL PRIMARY KEY,
+  id_medico INT NOT NULL,
+  id_paciente INT NOT NULL,
+  data_consulta DATE NOT NULL,
+  horario INT NOT NULL,
+  status VARCHAR(20) DEFAULT 'AGENDADA',
+  data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
 );
