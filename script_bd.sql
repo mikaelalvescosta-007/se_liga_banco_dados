@@ -40,3 +40,5 @@ CREATE TABLE consulta (
 INSERT INTO medico (nome, especialidade) VALUES
 ('Dr. Marcos', 'Ortopedista'),
 ('Dr. Gustavo', 'Cardiologia');
+
+INSERT INTO paciente (nome, cpf) VALUES
